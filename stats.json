@@ -1,0 +1,32 @@
+{
+ "repo": "360-zambia-apis-for-agents-by-agentpopulation",
+ "title": "Zambia API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 365,
+ "unique_urls": 365,
+ "services": 1,
+ "formats": {
+  "xml": 365
+ },
+ "categories": {
+  "Government & Open Data": 365
+ },
+ "tested_range": {
+  "min": "2026-12-25",
+  "max": "2026-12-25"
+ },
+ "selection_rule": "rows where `country` is `ZM` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Zambia_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 365
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
